@@ -20,7 +20,7 @@ function render() {
     const max = Math.max(1e-10, ...summary.map(([, n]) => Math.abs(n)));
     $('label').textContent = (value < 0 ? 'Count' : 'Sum of ' + headers[value]) + ' by ' + headers[key];
     $('total').textContent = number(summary.reduce((s, r) => s + r[1], 0));
-    $('count').textContent = `${rows.length} of ${records.length} rows · ${summary.length} groups · Top 10 shown`;
+    $('count').textContent = `${rows.length} of ${records.length} ${records.length === 1 ? 'row' : 'rows'} · ${summary.length} ${summary.length === 1 ? 'group' : 'groups'}${summary.length > 10 ? ' · Top 10 shown' : ''}`;
     $('bars').replaceChildren();
     for (const [name, n] of summary.slice(0, 10)) {
         const line = document.createElement('div');
