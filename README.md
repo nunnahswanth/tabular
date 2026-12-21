@@ -1,5 +1,7 @@
 # Tabular
 
+[Open Tabular ↗](https://tabular-haswanth.vercel.app)
+
 Explore a CSV with grouped bar charts, row search and downloadable JSON summaries.
 
 In the sample, grouping revenue by market combines two Singapore rows into **11,760**.
